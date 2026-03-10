@@ -73,4 +73,37 @@ https://github.com/kunalkrishnan/oracle-to-adls-medallion-migration
 
 ## Architecture
 
+## Data Engineering Pipeline
+
+```text
+Source Systems
+     │
+     ▼
+Azure Data Factory
+     │
+     ▼
+Azure Data Lake (Bronze Layer)
+     │
+     ▼
+Databricks Transformations
+     │
+     ▼
+Delta Lake (Silver Layer)
+     │
+     ▼
+Gold Layer Aggregations
+     │
+     ▼
+Azure Synapse Analytics
+     │
+     ▼
+Power BI Dashboards
+```
+## Wiki Navigation
+
+- [Architecture](./Data-Engineering-Architecture)
+- [Delta Lake Optimization](./Delta-Lake-Optimization-Wiki-Page)
+- [Azure Data Engineering Platform](./Azure-Data-Engineering-Platform)
+- [Oracle to ADLS Medallion Migration](./Oracle-ADLS-Medallion-Migration)
+
 Typical pipeline used in my projects:
