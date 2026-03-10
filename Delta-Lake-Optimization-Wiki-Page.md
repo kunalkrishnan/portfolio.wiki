@@ -16,6 +16,22 @@ partitionBy("order_date")
 
 Used to optimize query filtering.
 
+## Performance Optimization Techniques
+
+| Technique | Purpose |
+|--------|--------|
+| Partitioning | Improve query performance |
+| Z-Order | Optimize filtering |
+| Caching | Speed up repeated queries |
+| Repartition | Optimize data shuffling |
+| Vacuum | Clean unused files |
+
+Example:
+
+OPTIMIZE sales ZORDER BY (customer_id)
+
+VACUUM sales RETAIN 168 HOURS
+
 Example:
 
 OPTIMIZE sales ZORDER BY (customer_id)
